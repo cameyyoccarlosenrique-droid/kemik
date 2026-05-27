@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --color-principal: rgb(247, 144, 60);
+    --color-secundario: rgb(231, 102, 9);
+    --fuentes-principal: 'Roboto', sans-serif;
+}
+
+body{
+    /* Esto es para fque Irem equivalga a 16px */
+    font-size: 62.5%;
+}
+
+/* estilo de header */
+.header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 8rem;
+    background-color: var(--color-principal);
+}
+
+.header h1{
+    font-family: var(--fuentes-principal);
+    font-size: 2rem;
+    color: white;
+}
+
+.header h1::before{
+    content: '';
+    position: absolute;
+    background-image: url(../img/gato.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 100px;
+    height: 100px;
+    left: 50px;
+    top: 10px;
+}
+
+.header .search{
+    width: 450px;
+    height: 50px;
+    background-color: white;
+    border-radius: 25px;
+}
+
+.header .search input[type="search"]{
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    outline: none;
+    border: none;
+    background: transparent;
+    padding: 6px;
+}
+
+.contenedor-iconos span{
+    font-size: 2rem;
+    color: white;
+    font-weight: 900;
+    margin-left: 10px; 
+}
+
+.nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 6rem;
+    background-color: var(--color-secundario);
+}
+
+.nav a{
+    font-size: 2rem;
+    text-decoration: none;
+    font-family: var(--fuente-principal);
+    font-weight: 500;
+    color: white;
+    transition: backgroud-color 1s ease;
+}
+
+.nav a:hover{
+    background-color: var(--color-principal);
+    padding: 1px 2px 1px 2px;
+    border-radius: 10px;
+}
+
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content : center;
+    width: 90%;
+    background-color: whitesmoke;
+    margin: 0 auto;
+}
+.contenedor-tarjeta{
+    width: 325px;
+    height: 425px;
+    background-color: rgb(232, 232, 248);
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+/* Inicio de tarjetas */
+.contenedor-tarjeta{
+    width: 325px;
+    height: 425px;
+    margin: 30px;
+    box-shadow: 10px 10px 10px grey;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    transition: transform 1s ease;
+}
+
+.contenedor-tarjeta:hover{
+    transform: scale(1.1);
+    transition: transform 1s ease;
+}
+
+
+.contenedor-tarjeta img{
+    width: 200px;
+    height: 200px;
+    margin-top: 10px;
+    margin-left: 60px;
+}
+
+.contenedor-tarjeta p{
+    font-size: 20px;
+    font-family: var(--color-principal);
+    margin-left: 10px;
+}
+
+.contenedor-tarjeta h1{
+    font-size: 25px;
+    margin-left: 10px;
+    margin-top: 10px;
+    color: var(--color-principal);
+}
+
+.contenedor-tarjeta h2{
+    font-size: 20px;
+    margin-left: 15;
+    margin-top: 5px;
+}
